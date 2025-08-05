@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Sigmar&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: "Sigmar",serif;
+}
+
+section{
+width: 100%;
+height: 75%;
+
+}
+
+
+.banner{
+    display: flex; /*ajuste de acordo com a disposição do espaço*/
+    align-items: center;/*alinha na vertical*/
+    justify-content: center;/*alinha na horizontal*/
+       }
+ .banner img{
+    width:75%;
+    height: 75%;
+       }
+.nossahistoria{
+    text-align: center;
+}
+
+.fachada{
+    display: flex; /*ajuste de acordo com a disposição do espaço*/
+    align-items: center;/*alinha na vertical*/
+    justify-content: center;/*alinha na horizontal*/
+
+}
+
+.lanches{
+  text-align: center;
+}
+
+
+.flexivel{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+    .mini{
+        margin: 10px;
+         right: 110px;
+         cursor: pointer;
+         padding: 20px;
+         width: 350px;
+         justify-content: space-around;/*alinha os intens ao longo do eixo principal*/
+         align-items: center;/*alinha os intens ao longo do eixo transversal*/
+         display: flex;/*organizaçao do codigo de maneira mais eficiente*/
+         flex-wrap: wrap;/*esta propiedade permite que os itens se movam para uma nova linha quando na há espaço suficiente no conteiner*/
+     
+     }
+     
+     
+
+
+
+
+.borda1{
+border: 3px solid black;
+border-radius: 50px;
+box-shadow: 15px 15px 15px;
+}
+
+.rodape{
+    text-align: center;
+}
+
